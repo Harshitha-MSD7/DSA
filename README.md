@@ -62,6 +62,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/Harshitha-MSD7/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0778-swim-in-rising-water](https://github.com/Harshitha-MSD7/DSA/tree/master/0778-swim-in-rising-water) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Harshitha-MSD7/DSA/tree/master/0857-minimum-cost-to-hire-k-workers) |
+| [0881-boats-to-save-people](https://github.com/Harshitha-MSD7/DSA/tree/master/0881-boats-to-save-people) |
 | [0994-rotting-oranges](https://github.com/Harshitha-MSD7/DSA/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/Harshitha-MSD7/DSA/tree/master/1046-last-stone-weight) |
 | [1254-number-of-closed-islands](https://github.com/Harshitha-MSD7/DSA/tree/master/1254-number-of-closed-islands) |
@@ -101,6 +102,7 @@
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Harshitha-MSD7/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0647-palindromic-substrings](https://github.com/Harshitha-MSD7/DSA/tree/master/0647-palindromic-substrings) |
+| [0881-boats-to-save-people](https://github.com/Harshitha-MSD7/DSA/tree/master/0881-boats-to-save-people) |
 | [1861-rotating-the-box](https://github.com/Harshitha-MSD7/DSA/tree/master/1861-rotating-the-box) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Harshitha-MSD7/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 ## Binary Search
@@ -263,6 +265,7 @@
 | [0056-merge-intervals](https://github.com/Harshitha-MSD7/DSA/tree/master/0056-merge-intervals) |
 | [0692-top-k-frequent-words](https://github.com/Harshitha-MSD7/DSA/tree/master/0692-top-k-frequent-words) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Harshitha-MSD7/DSA/tree/master/0857-minimum-cost-to-hire-k-workers) |
+| [0881-boats-to-save-people](https://github.com/Harshitha-MSD7/DSA/tree/master/0881-boats-to-save-people) |
 ## Quicksort
 |  |
 | ------- |
@@ -293,6 +296,7 @@
 |  |
 | ------- |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Harshitha-MSD7/DSA/tree/master/0857-minimum-cost-to-hire-k-workers) |
+| [0881-boats-to-save-people](https://github.com/Harshitha-MSD7/DSA/tree/master/0881-boats-to-save-people) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Harshitha-MSD7/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 ## Binary Lifting
 |  |
@@ -348,4 +352,8 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Harshitha-MSD7/DSA/tree/master/0300-longest-increasing-subsequence) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/Harshitha-MSD7/DSA/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
