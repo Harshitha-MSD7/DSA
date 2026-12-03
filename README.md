@@ -61,6 +61,7 @@
 | [0636-exclusive-time-of-functions](https://github.com/Harshitha-MSD7/DSA/tree/master/0636-exclusive-time-of-functions) |
 | [0690-employee-importance](https://github.com/Harshitha-MSD7/DSA/tree/master/0690-employee-importance) |
 | [0692-top-k-frequent-words](https://github.com/Harshitha-MSD7/DSA/tree/master/0692-top-k-frequent-words) |
+| [0724-find-pivot-index](https://github.com/Harshitha-MSD7/DSA/tree/master/0724-find-pivot-index) |
 | [0746-min-cost-climbing-stairs](https://github.com/Harshitha-MSD7/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0778-swim-in-rising-water](https://github.com/Harshitha-MSD7/DSA/tree/master/0778-swim-in-rising-water) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Harshitha-MSD7/DSA/tree/master/0857-minimum-cost-to-hire-k-workers) |
@@ -363,4 +364,8 @@
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Harshitha-MSD7/DSA/tree/master/0881-boats-to-save-people) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/Harshitha-MSD7/DSA/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
