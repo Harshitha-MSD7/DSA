@@ -11,6 +11,7 @@
 | [0692-top-k-frequent-words](https://github.com/Harshitha-MSD7/DSA/tree/master/0692-top-k-frequent-words) |
 | [1202-smallest-string-with-swaps](https://github.com/Harshitha-MSD7/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshitha-MSD7/DSA/tree/master/1357-apply-discount-every-n-orders) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/Harshitha-MSD7/DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [3484-design-spreadsheet](https://github.com/Harshitha-MSD7/DSA/tree/master/3484-design-spreadsheet) |
 ## String
 |  |
@@ -73,6 +74,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Harshitha-MSD7/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Harshitha-MSD7/DSA/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshitha-MSD7/DSA/tree/master/1357-apply-discount-every-n-orders) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/Harshitha-MSD7/DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Harshitha-MSD7/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1861-rotating-the-box](https://github.com/Harshitha-MSD7/DSA/tree/master/1861-rotating-the-box) |
 | [2050-parallel-courses-iii](https://github.com/Harshitha-MSD7/DSA/tree/master/2050-parallel-courses-iii) |
@@ -351,6 +353,7 @@
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/Harshitha-MSD7/DSA/tree/master/0692-top-k-frequent-words) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/Harshitha-MSD7/DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 ## Knapsack Problem
 |  |
 | ------- |
