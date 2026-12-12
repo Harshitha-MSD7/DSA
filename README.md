@@ -21,6 +21,7 @@
 | [0072-edit-distance](https://github.com/Harshitha-MSD7/DSA/tree/master/0072-edit-distance) |
 | [0399-evaluate-division](https://github.com/Harshitha-MSD7/DSA/tree/master/0399-evaluate-division) |
 | [0412-fizz-buzz](https://github.com/Harshitha-MSD7/DSA/tree/master/0412-fizz-buzz) |
+| [0443-string-compression](https://github.com/Harshitha-MSD7/DSA/tree/master/0443-string-compression) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Harshitha-MSD7/DSA/tree/master/0535-encode-and-decode-tinyurl) |
 | [0647-palindromic-substrings](https://github.com/Harshitha-MSD7/DSA/tree/master/0647-palindromic-substrings) |
 | [0692-top-k-frequent-words](https://github.com/Harshitha-MSD7/DSA/tree/master/0692-top-k-frequent-words) |
@@ -113,6 +114,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Harshitha-MSD7/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0443-string-compression](https://github.com/Harshitha-MSD7/DSA/tree/master/0443-string-compression) |
 | [0647-palindromic-substrings](https://github.com/Harshitha-MSD7/DSA/tree/master/0647-palindromic-substrings) |
 | [0881-boats-to-save-people](https://github.com/Harshitha-MSD7/DSA/tree/master/0881-boats-to-save-people) |
 | [1861-rotating-the-box](https://github.com/Harshitha-MSD7/DSA/tree/master/1861-rotating-the-box) |
