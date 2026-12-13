@@ -274,6 +274,7 @@
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Harshitha-MSD7/DSA/tree/master/0007-reverse-integer) |
 | [0070-climbing-stairs](https://github.com/Harshitha-MSD7/DSA/tree/master/0070-climbing-stairs) |
 | [0264-ugly-number-ii](https://github.com/Harshitha-MSD7/DSA/tree/master/0264-ugly-number-ii) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Harshitha-MSD7/DSA/tree/master/0380-insert-delete-getrandom-o1) |
