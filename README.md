@@ -42,6 +42,7 @@
 | [0535-encode-and-decode-tinyurl](https://github.com/Harshitha-MSD7/DSA/tree/master/0535-encode-and-decode-tinyurl) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Harshitha-MSD7/DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshitha-MSD7/DSA/tree/master/1357-apply-discount-every-n-orders) |
+| [1472-design-browser-history](https://github.com/Harshitha-MSD7/DSA/tree/master/1472-design-browser-history) |
 | [3484-design-spreadsheet](https://github.com/Harshitha-MSD7/DSA/tree/master/3484-design-spreadsheet) |
 ## Hash Function
 |  |
@@ -80,6 +81,7 @@
 | [1254-number-of-closed-islands](https://github.com/Harshitha-MSD7/DSA/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshitha-MSD7/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Harshitha-MSD7/DSA/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1472-design-browser-history](https://github.com/Harshitha-MSD7/DSA/tree/master/1472-design-browser-history) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Harshitha-MSD7/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1861-rotating-the-box](https://github.com/Harshitha-MSD7/DSA/tree/master/1861-rotating-the-box) |
 | [2050-parallel-courses-iii](https://github.com/Harshitha-MSD7/DSA/tree/master/2050-parallel-courses-iii) |
@@ -169,6 +171,7 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Harshitha-MSD7/DSA/tree/master/0021-merge-two-sorted-lists) |
+| [1472-design-browser-history](https://github.com/Harshitha-MSD7/DSA/tree/master/1472-design-browser-history) |
 ## Recursion
 |  |
 | ------- |
@@ -247,6 +250,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/Harshitha-MSD7/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0232-implement-queue-using-stacks](https://github.com/Harshitha-MSD7/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0636-exclusive-time-of-functions](https://github.com/Harshitha-MSD7/DSA/tree/master/0636-exclusive-time-of-functions) |
+| [1472-design-browser-history](https://github.com/Harshitha-MSD7/DSA/tree/master/1472-design-browser-history) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Harshitha-MSD7/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Harshitha-MSD7/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Harshitha-MSD7/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
@@ -352,6 +356,7 @@
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Harshitha-MSD7/DSA/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1472-design-browser-history](https://github.com/Harshitha-MSD7/DSA/tree/master/1472-design-browser-history) |
 ## Memoization
 |  |
 | ------- |
@@ -393,4 +398,8 @@
 | [0713-subarray-product-less-than-k](https://github.com/Harshitha-MSD7/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Harshitha-MSD7/DSA/tree/master/0724-find-pivot-index) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Harshitha-MSD7/DSA/tree/master/3364-minimum-positive-sum-subarray) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/Harshitha-MSD7/DSA/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
