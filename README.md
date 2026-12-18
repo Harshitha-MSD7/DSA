@@ -85,6 +85,7 @@
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Harshitha-MSD7/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1861-rotating-the-box](https://github.com/Harshitha-MSD7/DSA/tree/master/1861-rotating-the-box) |
 | [2050-parallel-courses-iii](https://github.com/Harshitha-MSD7/DSA/tree/master/2050-parallel-courses-iii) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Harshitha-MSD7/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Harshitha-MSD7/DSA/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Harshitha-MSD7/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3484-design-spreadsheet](https://github.com/Harshitha-MSD7/DSA/tree/master/3484-design-spreadsheet) |
@@ -123,6 +124,7 @@
 | [0881-boats-to-save-people](https://github.com/Harshitha-MSD7/DSA/tree/master/0881-boats-to-save-people) |
 | [1861-rotating-the-box](https://github.com/Harshitha-MSD7/DSA/tree/master/1861-rotating-the-box) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Harshitha-MSD7/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Harshitha-MSD7/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Harshitha-MSD7/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
@@ -167,6 +169,7 @@
 | [0778-swim-in-rising-water](https://github.com/Harshitha-MSD7/DSA/tree/master/0778-swim-in-rising-water) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Harshitha-MSD7/DSA/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [1046-last-stone-weight](https://github.com/Harshitha-MSD7/DSA/tree/master/1046-last-stone-weight) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Harshitha-MSD7/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Linked List
 |  |
 | ------- |
@@ -298,6 +301,7 @@
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Harshitha-MSD7/DSA/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0881-boats-to-save-people](https://github.com/Harshitha-MSD7/DSA/tree/master/0881-boats-to-save-people) |
 | [1202-smallest-string-with-swaps](https://github.com/Harshitha-MSD7/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Harshitha-MSD7/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Quicksort
 |  |
 | ------- |
@@ -332,6 +336,7 @@
 | [0881-boats-to-save-people](https://github.com/Harshitha-MSD7/DSA/tree/master/0881-boats-to-save-people) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Harshitha-MSD7/DSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harshitha-MSD7/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Harshitha-MSD7/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -397,6 +402,7 @@
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/Harshitha-MSD7/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Harshitha-MSD7/DSA/tree/master/0724-find-pivot-index) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Harshitha-MSD7/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Harshitha-MSD7/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 ## Doubly-Linked List
 |  |
