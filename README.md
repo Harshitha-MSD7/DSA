@@ -85,6 +85,7 @@
 | [1472-design-browser-history](https://github.com/Harshitha-MSD7/DSA/tree/master/1472-design-browser-history) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Harshitha-MSD7/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1861-rotating-the-box](https://github.com/Harshitha-MSD7/DSA/tree/master/1861-rotating-the-box) |
+| [1901-find-a-peak-element-ii](https://github.com/Harshitha-MSD7/DSA/tree/master/1901-find-a-peak-element-ii) |
 | [2050-parallel-courses-iii](https://github.com/Harshitha-MSD7/DSA/tree/master/2050-parallel-courses-iii) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Harshitha-MSD7/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Harshitha-MSD7/DSA/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -115,6 +116,7 @@
 | [0994-rotting-oranges](https://github.com/Harshitha-MSD7/DSA/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/Harshitha-MSD7/DSA/tree/master/1254-number-of-closed-islands) |
 | [1861-rotating-the-box](https://github.com/Harshitha-MSD7/DSA/tree/master/1861-rotating-the-box) |
+| [1901-find-a-peak-element-ii](https://github.com/Harshitha-MSD7/DSA/tree/master/1901-find-a-peak-element-ii) |
 | [3484-design-spreadsheet](https://github.com/Harshitha-MSD7/DSA/tree/master/3484-design-spreadsheet) |
 ## Two Pointers
 |  |
@@ -136,6 +138,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/Harshitha-MSD7/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0713-subarray-product-less-than-k](https://github.com/Harshitha-MSD7/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0778-swim-in-rising-water](https://github.com/Harshitha-MSD7/DSA/tree/master/0778-swim-in-rising-water) |
+| [1901-find-a-peak-element-ii](https://github.com/Harshitha-MSD7/DSA/tree/master/1901-find-a-peak-element-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
