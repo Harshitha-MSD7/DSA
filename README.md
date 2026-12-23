@@ -83,6 +83,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/Harshitha-MSD7/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Harshitha-MSD7/DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1472-design-browser-history](https://github.com/Harshitha-MSD7/DSA/tree/master/1472-design-browser-history) |
+| [1552-magnetic-force-between-two-balls](https://github.com/Harshitha-MSD7/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Harshitha-MSD7/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1861-rotating-the-box](https://github.com/Harshitha-MSD7/DSA/tree/master/1861-rotating-the-box) |
 | [1901-find-a-peak-element-ii](https://github.com/Harshitha-MSD7/DSA/tree/master/1901-find-a-peak-element-ii) |
@@ -138,6 +139,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/Harshitha-MSD7/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0713-subarray-product-less-than-k](https://github.com/Harshitha-MSD7/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0778-swim-in-rising-water](https://github.com/Harshitha-MSD7/DSA/tree/master/0778-swim-in-rising-water) |
+| [1552-magnetic-force-between-two-balls](https://github.com/Harshitha-MSD7/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [1901-find-a-peak-element-ii](https://github.com/Harshitha-MSD7/DSA/tree/master/1901-find-a-peak-element-ii) |
 ## Dynamic Programming
 |  |
@@ -306,6 +308,7 @@
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Harshitha-MSD7/DSA/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0881-boats-to-save-people](https://github.com/Harshitha-MSD7/DSA/tree/master/0881-boats-to-save-people) |
 | [1202-smallest-string-with-swaps](https://github.com/Harshitha-MSD7/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [1552-magnetic-force-between-two-balls](https://github.com/Harshitha-MSD7/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Harshitha-MSD7/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Quicksort
 |  |
