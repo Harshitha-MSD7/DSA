@@ -41,6 +41,7 @@
 | [0380-insert-delete-getrandom-o1](https://github.com/Harshitha-MSD7/DSA/tree/master/0380-insert-delete-getrandom-o1) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Harshitha-MSD7/DSA/tree/master/0535-encode-and-decode-tinyurl) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Harshitha-MSD7/DSA/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0729-my-calendar-i](https://github.com/Harshitha-MSD7/DSA/tree/master/0729-my-calendar-i) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshitha-MSD7/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1472-design-browser-history](https://github.com/Harshitha-MSD7/DSA/tree/master/1472-design-browser-history) |
 | [3484-design-spreadsheet](https://github.com/Harshitha-MSD7/DSA/tree/master/3484-design-spreadsheet) |
@@ -72,6 +73,7 @@
 | [0692-top-k-frequent-words](https://github.com/Harshitha-MSD7/DSA/tree/master/0692-top-k-frequent-words) |
 | [0713-subarray-product-less-than-k](https://github.com/Harshitha-MSD7/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Harshitha-MSD7/DSA/tree/master/0724-find-pivot-index) |
+| [0729-my-calendar-i](https://github.com/Harshitha-MSD7/DSA/tree/master/0729-my-calendar-i) |
 | [0746-min-cost-climbing-stairs](https://github.com/Harshitha-MSD7/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0778-swim-in-rising-water](https://github.com/Harshitha-MSD7/DSA/tree/master/0778-swim-in-rising-water) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Harshitha-MSD7/DSA/tree/master/0857-minimum-cost-to-hire-k-workers) |
@@ -138,6 +140,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Harshitha-MSD7/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0300-longest-increasing-subsequence](https://github.com/Harshitha-MSD7/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0713-subarray-product-less-than-k](https://github.com/Harshitha-MSD7/DSA/tree/master/0713-subarray-product-less-than-k) |
+| [0729-my-calendar-i](https://github.com/Harshitha-MSD7/DSA/tree/master/0729-my-calendar-i) |
 | [0778-swim-in-rising-water](https://github.com/Harshitha-MSD7/DSA/tree/master/0778-swim-in-rising-water) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Harshitha-MSD7/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [1901-find-a-peak-element-ii](https://github.com/Harshitha-MSD7/DSA/tree/master/1901-find-a-peak-element-ii) |
@@ -416,4 +419,12 @@
 |  |
 | ------- |
 | [1472-design-browser-history](https://github.com/Harshitha-MSD7/DSA/tree/master/1472-design-browser-history) |
+## Segment Tree
+|  |
+| ------- |
+| [0729-my-calendar-i](https://github.com/Harshitha-MSD7/DSA/tree/master/0729-my-calendar-i) |
+## Ordered Set
+|  |
+| ------- |
+| [0729-my-calendar-i](https://github.com/Harshitha-MSD7/DSA/tree/master/0729-my-calendar-i) |
 <!---LeetCode Topics End-->
