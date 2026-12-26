@@ -15,21 +15,22 @@
  */
 class Solution {
     public boolean isBalanced(TreeNode root) {
-        if(dfsHeight(root) == -1) return false;
+        int res = helper(root);
+        if(res == -1) return false;
         return true;
     }
+    private int helper(TreeNode root){
 
-    private int dfsHeight(TreeNode node){
+        if(root == null) return 0;
 
-        // Base Case 
-        if(node == null) return 0;
-        
-        int left = dfsHeight(node.left);
-        int right = dfsHeight(node.right);
+        int left = helper(root.left);
+        int right = helper(root.right);
 
-        if((left == -1 || right == -1) || (Math.abs(left - right) > 1))return -1;
+        int diff = Math.abs(left - right);
 
-        return Math.max(left, right)+1;
-        
+        if(left == -1 || right == -1 || diff > 1) return -1;
+
+        return Math.max(left, right) + 1;
+
     }
 }
