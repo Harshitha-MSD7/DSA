@@ -1,63 +1,35 @@
-// Problem: Book Allocation Problem
+// Problem: Frog Jump
 // Platform: TUF+
 // Contest: N/A
 // Rating/Difficulty: N/A
 // Language: Java
 // Verdict: Accepted
-// URL: https://takeuforward.org/practice/dsa/book-allocation-problem?category=faqs&source=strivers-a2z-dsa-sheet&sidebar=0&ai=true
-// Solved on: 2026-12-23T05:36:28.912Z
+// URL: 
+// Solved on: 2026-12-26T04:58:21.428Z
 
 class Solution {
-    public int findPages(int[] nums, int m) {
-        // Maximin BS
-        // FFFFF'T'TTT
+    public int frogJump(int[] heights) {
 
-        if (nums.length < m) return -1;
+       //  heights = [2, 1, 3, 5, 4] 
 
-        int left = 0;
-        int right = 0;
-        int sum = 0;
+       int n = heights.length;
 
-        for(int num : nums){
-            left = Math.max(left, num);
-            sum += num;
+       if(n==1) return 0;
+
+       // dp[i] -> the min energy to get to the ith step
+       int[] dp = new int[n];
+
+        // Base case
+        dp[0] = 0;
+        dp[1] = Math.abs(heights[1] - heights[0]);
+
+        for(int i = 2; i < n; i++){
+            int oneStep = dp[i-2] + Math.abs(heights[i-2]-heights[i]);
+            int twoStep = dp[i-1] + Math.abs(heights[i-1] - heights[i]);
+            dp[i] = Math.min(oneStep, twoStep);
         }
 
-        right = sum;
 
-        while(left < right){
-
-            int mid = left + (right - left)/2;
-
-            if(isPossible(nums, mid, m)){
-                right = mid;
-            }
-            else{
-
-                left = mid + 1;
-            }
-
-        }
-
-        return left;
-
-    }
-
-    private boolean isPossible(int[] nums, int maxPages, int numStudents){
-        int students = 1;
-        int sum = 0;
-
-        for(int num : nums){
-            sum += num;
-
-            if(sum >maxPages){
-                sum = num;
-                students++;
-            }
-        }
-
-        if(students <= numStudents) return true;
-        return false;
-
+       return dp[n-1]; 
     }
 }
