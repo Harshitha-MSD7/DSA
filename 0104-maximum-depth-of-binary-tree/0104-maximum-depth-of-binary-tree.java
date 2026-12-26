@@ -14,17 +14,12 @@
  * }
  */
 class Solution {
-
+    
     public int maxDepth(TreeNode root) {
-     // At each node we want to know what is the max
+        
         if(root == null) return 0;
 
-        return helper(root, 0);  
+        return 1 + Math.max(maxDepth(root.left), maxDepth(root.right));
     }
-    private int helper(TreeNode root, int depth){
-
-        if(root == null) return depth;
-
-        return Math.max(helper(root.left, depth+1),helper(root.right, depth+1));  
-    }
+    
 }
