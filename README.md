@@ -94,6 +94,7 @@
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Harshitha-MSD7/DSA/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Harshitha-MSD7/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3484-design-spreadsheet](https://github.com/Harshitha-MSD7/DSA/tree/master/3484-design-spreadsheet) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Harshitha-MSD7/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -426,6 +427,7 @@
 | [0724-find-pivot-index](https://github.com/Harshitha-MSD7/DSA/tree/master/0724-find-pivot-index) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Harshitha-MSD7/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Harshitha-MSD7/DSA/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Harshitha-MSD7/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Doubly-Linked List
 |  |
 | ------- |
