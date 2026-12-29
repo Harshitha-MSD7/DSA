@@ -1,11 +1,11 @@
-// Problem: H. N Times
+// Problem: F-Equation
 // Platform: codeforces
 // Contest: N/A
 // Rating/Difficulty: N/A
 // Language: Java
 // Verdict: Accepted
 // URL: https://codeforces.com/group/MWSDmqGsZm/contest/223205/my
-// Solved on: 2026-12-29T18:37:50.211Z
+// Solved on: 2026-12-29T21:52:08.003Z
 
 import java.util.*;
 
@@ -13,22 +13,17 @@ public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        int t = sc.nextInt(); // Read number of test cases
+        int x = sc.nextInt();
+        int n = sc.nextInt();
 
-        for (int i = 0; i < t; i++) {
-            int n = sc.nextInt();         // Read the number N
-            char c = sc.next().charAt(0); // Read the character C
+        long res = 0;
 
-            helper(n,c);
-
+        for(int i=2; i<=n; i++){
+            if(i%2 == 0)
+                res += Math.pow(x,i);
         }
 
-        sc.close();
-    }
-    private static void helper(int n, char c){
-        for(int i = 0; i < n; i++){
-            System.out.print(c + " ");
-        }
-        System.out.println();
+        System.out.println(res);
+        
     }
 }
