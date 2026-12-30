@@ -1,13 +1,13 @@
-// Problem: M. Distinct Numbers - Sheet # 5 (Functions)
+// Problem: O. Five in One - Sheet #5 (Functions)
 // Platform: codeforces
 // Contest: N/A - Training
 // Rating/Difficulty: N/A - Training
 // Language: Java
 // Verdict: Accepted
 // URL: https://codeforces.com/group/MWSDmqGsZm/contest/223205/my
-// Solved on: 2026-12-30T03:11:21.909Z
+// Solved on: 2026-12-30T05:08:56.467Z
 
-// M. Distinct Numbers - Sheet # 5 (Functions)
+// O. Five in One - Sheet #5 (Functions)
 
 import java.util.*;
 
@@ -16,40 +16,96 @@ public class Main {
         Scanner sc = new Scanner(System.in);
 
         int n = sc.nextInt();
-        int x = sc.nextInt() - 1;
-        int y = sc.nextInt() - 1;
-        int[][] matrix = new int[n][n];
+        int[] arr = new int[n];
 
-        for(int i = 0; i<n; i++){
-            for(int j = 0; j<n; j++){
-                matrix[i][j] = sc.nextInt();
-            }
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
         }
-        
-        swap(matrix, x, y);
 
-        for(int i = 0; i<n; i++){
-            for(int j = 0; j<n; j++){
-                System.out.print(matrix[i][j] + " ");
-            }
-            System.out.println();
-        }
+        System.out.println("The maximum number : " + getMax(arr));
+        System.out.println("The minimum number : " + getMin(arr));
+        System.out.println("The number of prime numbers : " + countPrimes(arr));
+        System.out.println("The number of palindrome numbers : " + countPalindromes(arr));
+        System.out.println("The number that has the maximum number of divisors : " + maxDivisorNumber(arr));
     }
 
-    private static void swap(int[][] matrix, int x, int y) {
+    private static int getMax(int[] arr) {
 
-        int n = matrix.length;
+        int max = Integer.MIN_VALUE;
 
-        // Swap row x with row y
-        int[] tempRow = matrix[x];
-        matrix[x] = matrix[y];
-        matrix[y] = tempRow;
-        
-        // Swap col x with col y
-        for(int row = 0; row<n; row++){
-            int temp = matrix[row][x];
-            matrix[row][x] = matrix[row][y];
-            matrix[row][y] = temp;
+        for(int num : arr){
+            max = Math.max(max, num);
         }
+
+        return max;
+    }
+
+    private static int getMin(int[] arr) {
+
+        int min = Integer.MAX_VALUE;
+
+        for(int num : arr){
+            min = Math.min(min, num);
+        }
+
+        return min;
+    }
+
+    private static int countPrimes(int[] arr) {
+        
+        int count = 0;
+
+        for(int num : arr){
+            if (num < 2) continue;
+            boolean isPrime = true;
+            for(int i= 2; i*i <= num; i++){
+                if(num % i == 0){
+                    isPrime = false;
+                    break;
+                }
+            }
+            if(isPrime){
+                count++;
+            }
+        }
+
+        return count;
+    }
+
+    private static int countPalindromes(int[] arr) {
+
+        int count = 0;
+
+        for(int num : arr){
+            int original = num;
+            int reversed = 0;
+            while(original > 0){
+                reversed *= 10;
+                reversed += (original%10);
+                original /= 10;
+            }
+            if(reversed == num) count++;
+        }
+
+        return count;
+    }
+
+    private static int maxDivisorNumber(int[] arr) {
+        int max = 0;
+        int res = 0;
+
+        for(int num : arr){
+            int divisors = 1;
+            for(int i = 1; i <= (num/2); i++){
+                if(num % i == 0) divisors++;
+            }
+            if(divisors == max) res = Math.max(res, num);
+            else if (divisors > max){
+                max = divisors;
+                res = num;
+            }
+        }
+
+        return res;
     }
 }
