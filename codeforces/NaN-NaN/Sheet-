@@ -1,0 +1,55 @@
+// Problem: M. Distinct Numbers - Sheet # 5 (Functions)
+// Platform: codeforces
+// Contest: N/A - Training
+// Rating/Difficulty: N/A - Training
+// Language: Java
+// Verdict: Accepted
+// URL: https://codeforces.com/group/MWSDmqGsZm/contest/223205/my
+// Solved on: 2026-12-30T03:11:21.909Z
+
+// M. Distinct Numbers - Sheet # 5 (Functions)
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+        int x = sc.nextInt() - 1;
+        int y = sc.nextInt() - 1;
+        int[][] matrix = new int[n][n];
+
+        for(int i = 0; i<n; i++){
+            for(int j = 0; j<n; j++){
+                matrix[i][j] = sc.nextInt();
+            }
+        }
+        
+        swap(matrix, x, y);
+
+        for(int i = 0; i<n; i++){
+            for(int j = 0; j<n; j++){
+                System.out.print(matrix[i][j] + " ");
+            }
+            System.out.println();
+        }
+    }
+
+    private static void swap(int[][] matrix, int x, int y) {
+
+        int n = matrix.length;
+
+        // Swap row x with row y
+        int[] tempRow = matrix[x];
+        matrix[x] = matrix[y];
+        matrix[y] = tempRow;
+        
+        // Swap col x with col y
+        for(int row = 0; row<n; row++){
+            int temp = matrix[row][x];
+            matrix[row][x] = matrix[row][y];
+            matrix[row][y] = temp;
+        }
+    }
+}
